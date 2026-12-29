@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>El Yazısı Okuyucu</string>
+<key>CFBundleDisplayName</key><string>El Yazısı Okuyucu</string>
+<key>CFBundleExecutable</key><string>baslat</string>
+<key>CFBundleIconFile</key><string>simge</string>
+<key>CFBundleIdentifier</key><string>yerel.el-yazisi-okuyucu</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>SURUM</string>
+<key>CFBundleVersion</key><string>SURUM</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSArchitecturePriority</key><array><string>arm64</string></array>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDocumentsFolderUsageDescription</key><string>Okunan metinler Belgeler klasörüne kaydedilir.</string>
+<key>NSDesktopFolderUsageDescription</key><string>Masaüstündeki resimleri okumak için.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>İndirilenler klasöründeki resimleri okumak için.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>USB bellekteki resimleri okumak için.</string>
+</dict></plist>

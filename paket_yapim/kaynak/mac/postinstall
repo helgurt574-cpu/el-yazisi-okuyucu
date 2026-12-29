@@ -1,0 +1,18 @@
+#!/bin/sh
+# Yükleyici, program Uygulamalar klasörüne kurulduktan sonra çalıştırır (yönetici olarak).
+# Eski Kur.app'in kurduğu sürümü kaldırır ve masaüstüne kısayol koyar. Hata olursa kurulumu bozmaz.
+UYG="$2/El Yazısı Okuyucu.app"
+KULLANICI=$(stat -f%Su /dev/console)
+[ -n "$KULLANICI" ] && [ "$KULLANICI" != root ] || exit 0
+EV=$(dscl . -read "/Users/$KULLANICI" NFSHomeDirectory 2>/dev/null | sed 's/^NFSHomeDirectory: //')
+[ -d "$EV" ] || exit 0
+
+ESKI="$EV/Library/Application Support/ElYaziOkuyucu"
+if [ -f "$ESKI/.el-yazisi-okuyucu" ]; then  # eski kurulum işareti: yalnızca o klasör silinir
+    rm -rf "$ESKI" "$EV/Library/Application Support/ElYaziOkuyucu-kurulum.json" \
+        "$EV/Applications/El Yazısı Okuyucu.app" "$EV/Desktop/El Yazısı Okuyucu.app" 2>/dev/null
+fi
+if [ -d "$EV/Desktop" ] && [ ! -e "$EV/Desktop/El Yazısı Okuyucu" ]; then
+    ln -s "$UYG" "$EV/Desktop/El Yazısı Okuyucu" 2>/dev/null && chown -h "$KULLANICI" "$EV/Desktop/El Yazısı Okuyucu"
+fi
+exit 0

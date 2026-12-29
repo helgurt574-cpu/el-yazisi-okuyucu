@@ -1,0 +1,20 @@
+# Yalnızca kod girer: önce her şey dışlanır, sonra bilinen kod dosyaları açılır.
+# El yazısı sayfaları, okunan metinler, eğitim verisi ve modeller yanlışlıkla eklenemesin.
+/*
+!/.gitignore
+!/README.md
+!/*.py
+!/baslat.sh
+!/paket_yapim/
+/paket_yapim/*
+!/paket_yapim/*.py
+!/paket_yapim/*.sh
+!/paket_yapim/BENIOKU-*.txt
+!/paket_yapim/kaynak/
+!/paket_yapim/indirilen/
+/paket_yapim/indirilen/*
+!/paket_yapim/indirilen/istenen.in
+__pycache__/
+*.pyc
+*.gguf
+*.log

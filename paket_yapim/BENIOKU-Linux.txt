@@ -1,0 +1,107 @@
+EL YAZISI OKUYUCU – Linux paketi
+===============================
+
+El yazısı (ve basılı) sayfaları bilgisayar metnine çevirir: Kurmancî, Türkçe, Soranî, Farsça, Arapça.
+Kurulum da kullanım da TAMAMEN İNTERNETSİZDİR: hiçbir resim ya da metin bilgisayardan dışarı çıkmaz.
+
+
+GEREKENLER
+----------
+- En az 16 GB bellek (RAM)
+- Yaklaşık 12 GB boş disk
+- Linux, x86-64 (64 bit Intel/AMD işlemci), Ubuntu 24.04 ve sonrası (ya da eşdeğeri)
+- Ekran kartı şart değildir. NVIDIA ekran kartı varsa (sürücü 580 ve sonrası) çok daha hızlı okur;
+  diğer ekran kartları da kullanılmaya çalışılır, olmazsa program kendiliğinden işlemciyle çalışır.
+
+
+KURULUM (bir kez)
+-----------------
+1. Bu klasörü USB bellekle getirin. USB bellek exFAT ya da NTFS biçiminde olmalı
+   (FAT32, 4 GB'tan büyük dosyaları taşıyamaz; model dosyası ~5,7 GB).
+2. Klasörde "Kur" dosyasına çift tıklayın.
+   Çift tıklayınca açılmazsa: Kur'a SAĞ tıklayın > "Program Olarak Çalıştır" (Run as a Program).
+   O da yoksa: sağ tık > Özellikler > "Programın çalıştırılmasına izin ver" kutusunu işaretleyip
+   yeniden çift tıklayın.
+3. Açılan pencerede "Kur" düğmesine basın. İlerleme çubuğu kalan süreyi gösterir (birkaç dakika).
+   Kurulum dosyaları bilgisayara kopyalar, kopyalarken bozuk olup olmadığını denetler ve masaüstüne
+   "El Yazısı Okuyucu" simgesi koyar. Bitince "Programı aç" düğmesine basın.
+4. Kurulum bitince USB belleği çıkarabilirsiniz; program artık bilgisayarda.
+
+Program şuraya kurulur: ~/.local/share/el-yazisi-okuyucu
+(Kurulum penceresindeki "Değiştir…" düğmesiyle başka bir yer seçilebilir.)
+
+Kaldırmak ya da yeniden kurmak için: Kur dosyasını yeniden açın; "Kaldır" ve "Yeniden kur" düğmeleri çıkar.
+Okunmuş metinleriniz kaldırınca silinmez.
+
+
+KULLANIM
+--------
+Masaüstündeki "El Yazısı Okuyucu" simgesine çift tıklayın. Program kendi penceresinde açılır
+(tarayıcı kullanılmaz). Varsayılan tema koyudur; üst çubuktaki ☀ / ☾ düğmesiyle aydınlık temaya geçilir.
+
+Pencere: solda sayfa şeridi, ortada sayfanın fotoğrafı, sağda okunan metin, altta ilerleme ve
+kaydetme düğmeleri.
+
+1. Resimleri ya da PDF'leri pencereye sürükleyip bırakın ya da "＋ Sayfa ekle" düğmesine basın
+   (birden fazla dosya, hatta bütün bir klasör eklenebilir). Yanlış eklenen dosyayı şeritte seçip
+   Delete'e basın.
+2. Yan ya da ters duran sayfayı okumadan önce fotoğrafın üstündeki ↺ / ↻ düğmeleriyle
+   (Ctrl+L / Ctrl+R) düzeltin.
+3. "Dil" listesinden sayfanın dilini seçin (bilmiyorsanız "Otomatik").
+4. "▶ Yazıya dök" düğmesine basın. Aynı düğme okuma sırasında "■ Durdur" olur: bitmiş sayfalar
+   kaydedilir, o an okunan sayfa atılır.
+5. Alttaki çubuk ilerlemeyi, geçen süreyi ve kalan süreyi gösterir. Kalan süre ilk sayfa bitince
+   hesaplanır; sonraki okumalarda bu bilgisayarın hızını hatırlar.
+6. Bitince sonuç Word (.docx) ve metin (.txt) olarak Belgeler klasöründeki "El Yazısı Okuyucu"
+   klasörüne kendiliğinden kaydedilir.
+
+Model (üst çubukta): "9B eğitilmiş" (varsayılan) ve "9B eğitimsiz" seçilebilir. Eğitilmiş model,
+el yazısı sayfalarıyla ayrıca eğitildi; testlerde el yazısını daha iyi okudu. Seçim hatırlanır;
+değiştirince yeni model bir sonraki okumada yüklenir.
+
+Dikkatli okuma (üst çubukta, varsayılan açık): sayfa iki farklı biçimde okunur; iki okumanın
+uyuşmadığı kelimeler pencerede SARIYLA işaretlenir, kontrol edilecek yerler bunlardır.
+Yaklaşık 3-4 kat uzun sürer.
+
+Düzeltme: sağdaki metne tıklayıp F3'e basın; imleç sıradaki sarı kelimeye gider.
+Yanlışsa üzerine doğrusunu yazın (sarısı kalkar), doğruysa F4'e ya da "✓ Doğru"ya basın.
+Metnin her yeri düzenlenebilir; Ctrl+Z geri alır. Bitince "Kaydet" (Ctrl+S).
+
+Alttaki düğmeler: "Kaydet" düzeltmeleri okumanın Word ve txt dosyasına yazar.
+"Farklı kaydet ▾" önce biçimi sorar (Word, PDF, Metin, RTF, Eski Word 97-2003), sonra yeri.
+"Word'de aç" Word dosyasını açar. "⋯" menüsünde "Metnin tamamını kopyala" ve "Çıktı klasörünü aç".
+Kaydedilen dosyalar renksizdir; sarı işaretler yalnızca pencerede görünür.
+
+"Okuma yarıda kaldı" uyarısı (kırmızı): model aynı şeyi durmadan yazmaya başlarsa okuma durdurulur;
+o sayfa eksik olabilir, kâğıtla karşılaştırın.
+
+İlk okumada model belleğe yüklenir (birkaç dakika). Okuma sırasında bellek yoğun kullanılır:
+aynı anda ağır programlar ve çok sayıda tarayıcı sekmesi açmayın.
+
+
+HIZ VE KALİTE
+-------------
+Program Qwen3.5-9B modeliyle okur. Daha büyük 27B modeli de denendi: 52 el yazısı sayfasında
+ikisi aynı doğrulukta okudu (kelime doğruluğu %76,9 ve %77,0), 9B dört kat hızlı. 9B Kurmancî ve
+Arapçada biraz daha iyi, Türkçede biraz geride.
+
+Eğitilmiş 9B (2026-12): aynı model, el yazısı sayfaları ve Arapça/Farsça el yazısı setleriyle ek
+eğitim almış hâli. Testlerde eğitimsiz 9B'ye göre: el yazısı sayfalarında kelime doğruluğu %66'dan
+%72'ye, el yazısı satırlarında %83'ten %89'a, Farsçada %30'dan %41'e, Arapçada %59'dan %62'ye çıktı;
+telefonla çekilmiş 13 Türkçe sayfada %88,7'ye karşı %88,1 (aynı düzey). Farsça sayfalarda nadiren
+kâğıtta olmayan metin yazabilir; önemli belgelerde iki modelle de okuyup karşılaştırabilirsiniz.
+
+Hız (bu tür bilgisayarlarda henüz denenmedi, tahmindir; dolu bir A5 el yazısı sayfası, dikkatli okuma):
+- NVIDIA ekran kartı (6 GB ve üstü): sayfa başına yaklaşık 1 dakika
+- Ekran kartı yok (yalnızca işlemci): yaklaşık 3-8 dakika
+Düz okuma bunun yaklaşık dörtte biri sürer.
+
+
+SORUN OLURSA
+------------
+- Kurulum hata verirse: pencerede yazan kayıt dosyasında ayrıntı vardır (el-yazisi-okuyucu-kurulum.log).
+  "Dosyalar eksik ya da bozuk" derse paketi USB'ye yeniden kopyalayıp tekrar kurun.
+- Program açılmıyorsa: kurulum klasöründeki program/program.log; model sunucusunun kaydı:
+  program/llama-sunucu.log (hata mesajları oradadır).
+- Ekran kartıyla sorun çıkıyorsa yalnızca işlemciyle çalıştırmak için (daha yavaş), terminalde:
+    OCR_ISLEMCI_ILE=1 ~/.local/share/el-yazisi-okuyucu/baslat.sh
