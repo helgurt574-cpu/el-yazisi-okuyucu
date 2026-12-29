@@ -147,3 +147,8 @@ Not (2026-12-21): okuma bittikten sonra yeni sayfa eklenince pencerenin çökmes
 | `dizustu_paketi/` | Başka bir Linux bilgisayar (MSI dizüstü) için internetsiz kurulum paketi; kendi `BENIOKU.md`'si vardır. Programda değişiklik yapılırsa `.py` dosyaları pakete yeniden kopyalanmalı |
 
 Başka bir model denemek için: `OCR_MODEL=Qwen/Qwen3.5-9B ./baslat.sh` (model önceden indirilmiş olmalıdır).
+
+## Lisans
+
+Bu depodaki kod [GPL-3.0](LICENSE) ile lisanslıdır. Program başka projeleri kullanır; onların kendi lisansları geçerlidir
+(ör. Qwen modelleri, llama.cpp, PySide6, PyMuPDF).
